@@ -1,2 +1,2 @@
 # GeraçãoTech
-Meu Aprendiado GT
+Meu Aprendizado GT
